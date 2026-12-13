@@ -1,0 +1,8 @@
+{
+"name": "amer-karim-partial-pressures",
+"private": true,
+"scripts": {
+"test": "node --test"
+},
+"license": "MIT"
+}
